@@ -1,4 +1,5 @@
 # PurpleControlCert — Pure-Init Lean 4.37.0 Certification of Closed-Loop Adaptive Purple Control (P5-P18)
+> DOI (`v1.0.0`): https://doi.org/10.5281/zenodo.25647839 | Concept: https://doi.org/10.5281/zenodo.25647838
 > Five-pillar Pure-Init Lean 4.37.0 proof tower + crown (`purple_control_five_pillar_crown`), 5/5 isolated mutants (`M01`-`M05`), 12/12 negative controls, 160/160 exact-rational parity (`r = 1.0`, `0.0` drift), and snapshot-only Channel-1 Connectome audit, consuming verbatim ConstellationCore v2.0.0 (`RatQ`, `FinSum`, `CertComb`, `WireJson`; 43 refs, 0 duplicates).
 > Author: Jordan D. Endres (ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with Google/DeepMind/Alphabet, Springer Nature, OWASP Foundation, or authors of cited papers.
 > Version: `v1.0.0` (Local Sealed) | Canon: ConstellationCore v2.0.0 (https://doi.org/10.5281/zenodo.25448872)
