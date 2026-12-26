@@ -1,0 +1,179 @@
+{
+  "schema_version": "purplecontrolcert.channel1_audit.v1",
+  "ok": true,
+  "passed": true,
+  "mode": "live_snapshot",
+  "zero_write_ro": true,
+  "gpu_vram_mib": 0,
+  "max_copies_per_db": 1,
+  "sqlite_uri_mode": "mode=ro&immutable=1",
+  "ro_write_rejected": true,
+  "host_mutations": 0,
+  "pre_post_sha256_equal": true,
+  "host_paths_redacted": true,
+  "snapshot_files_verified": [
+    "aaeli_state.sqlite",
+    "aaeli_state.sqlite-shm",
+    "aaeli_state.sqlite-wal",
+    "failure_memory.sqlite",
+    "failure_memory.sqlite-shm",
+    "failure_memory.sqlite-wal",
+    "stream_confusion.json"
+  ],
+  "p2_stream_confusion": {
+    "domains_tracked": 10,
+    "low_tnr_domains_detected": 3,
+    "certified_p10_lifts": [
+      {
+        "domain_slot": "domain_01",
+        "steps": 40,
+        "pi_q": {
+          "num": 457,
+          "den": 500
+        },
+        "tpr_q": {
+          "num": 27,
+          "den": 40
+        },
+        "tnr_bad_q": {
+          "num": 153,
+          "den": 500
+        },
+        "tnr_target_q": {
+          "num": 9,
+          "den": 10
+        },
+        "p10_lift_certified": true,
+        "ppv_before_q": {
+          "num": 308475,
+          "den": 338317
+        },
+        "ppv_after_q": {
+          "num": 12339,
+          "den": 12511
+        },
+        "ppv_strictly_higher": true
+      },
+      {
+        "domain_slot": "domain_02",
+        "steps": 10,
+        "pi_q": {
+          "num": 251,
+          "den": 500
+        },
+        "tpr_q": {
+          "num": 9,
+          "den": 10
+        },
+        "tnr_bad_q": {
+          "num": 1,
+          "den": 10
+        },
+        "tnr_target_q": {
+          "num": 9,
+          "den": 10
+        },
+        "p10_lift_certified": true,
+        "ppv_before_q": {
+          "num": 251,
+          "den": 500
+        },
+        "ppv_after_q": {
+          "num": 753,
+          "den": 836
+        },
+        "ppv_strictly_higher": true
+      },
+      {
+        "domain_slot": "domain_03",
+        "steps": 7,
+        "pi_q": {
+          "num": 839,
+          "den": 1000
+        },
+        "tpr_q": {
+          "num": 7,
+          "den": 10
+        },
+        "tnr_bad_q": {
+          "num": 3,
+          "den": 10
+        },
+        "tnr_target_q": {
+          "num": 9,
+          "den": 10
+        },
+        "p10_lift_certified": true,
+        "ppv_before_q": {
+          "num": 839,
+          "den": 1000
+        },
+        "ppv_after_q": {
+          "num": 839,
+          "den": 862
+        },
+        "ppv_strictly_higher": true
+      }
+    ],
+    "all_p10_lifts_valid": true
+  },
+  "p2_aaeli_ville": {
+    "sessions_count": 2,
+    "observations_count": 160,
+    "audited_count": 36,
+    "alpha_min_q": {
+      "num": 1,
+      "den": 20
+    },
+    "ville_e_threshold_q": {
+      "num": 20,
+      "den": 1
+    },
+    "multistep_ville_certified": true,
+    "e_value_q": {
+      "num": 20,
+      "den": 1
+    },
+    "e_times_alpha_q": {
+      "num": 1,
+      "den": 1
+    }
+  },
+  "p3_failure_memory_diversity": {
+    "total_dead_ends": 150,
+    "distinct_categories": 7,
+    "normalized_shannon_entropy": 0.633029,
+    "security_escape_classes": 0,
+    "category_counts": {
+      "go_compile_or_test_error": 20,
+      "lean_elaboration_error": 81,
+      "other_repair_error": 5,
+      "python_pytest_or_type_error": 38,
+      "rust_or_ts_build_error": 2,
+      "sqlite_schema_or_lock_error": 3,
+      "z3_or_solver_error": 1
+    }
+  },
+  "certified_control_bounds": {
+    "p1_af7_dominates": true,
+    "p1_af7_net_savings_q": {
+      "num": 93,
+      "den": 1
+    },
+    "p4_immune_2pct_cap_certified": true,
+    "p5_law5d1_decorr_certified": true,
+    "p5_keff_cross_q": {
+      "num": 5,
+      "den": 2
+    },
+    "p5_keff_same_q": {
+      "num": 15,
+      "den": 14
+    },
+    "p5_owasp_4layer_certified": true,
+    "p5_owasp_4layer_bypass_q": {
+      "num": 3,
+      "den": 400
+    }
+  }
+}

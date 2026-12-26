@@ -1,0 +1,121 @@
+{
+  "schema_version": "purplecontrolcert.cve_reintro_spec.v1",
+  "copy_ignore": [
+    ".git",
+    ".lake",
+    "__pycache__",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+    "build",
+    "out",
+    "tmp"
+  ],
+  "cases": [
+    {
+      "case_id": "M01",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "patch": "patches/m01_stackelberg.diff",
+      "patch_sha256": "b236e727570c58971017038f656c215ce753754576f93fd4898705da41732f5a",
+      "patch_cwd": ".",
+      "verifier_cwd": ".",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_py_witness.py",
+        "--case",
+        "M01"
+      ],
+      "expected_tokens": [
+        "WITNESS_M01_STACKELBERG_BREACH_GUARD"
+      ],
+      "lean_theorem": "PurpleControlCert.BugInjection.M01.m01_buggy_not_safe",
+      "summary": "Drop c_breach > 0 guard in eval_stackelberg_admit"
+    },
+    {
+      "case_id": "M02",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "patch": "patches/m02_tnr_collapse.diff",
+      "patch_sha256": "c4ddc6a4820f875ce4492a7a8d4d09366faaf8144bfb6beb0aa20acb4169d61d",
+      "patch_cwd": ".",
+      "verifier_cwd": ".",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_py_witness.py",
+        "--case",
+        "M02"
+      ],
+      "expected_tokens": [
+        "WITNESS_M02_TNR_ZERO_COLLAPSE"
+      ],
+      "lean_theorem": "PurpleControlCert.BugInjection.M02.m02_buggy_not_safe",
+      "summary": "Drop two-sided TNR > 0 and tnr_bad < tnr_good guards permitting TNR=0 collapse"
+    },
+    {
+      "case_id": "M03",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "patch": "patches/m03_galois_leak.diff",
+      "patch_sha256": "9e9ef10a063585f3b34d7771e6bab68690b56ce3e0fee31a0d767d5a72bd8a10",
+      "patch_cwd": ".",
+      "verifier_cwd": ".",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_py_witness.py",
+        "--case",
+        "M03"
+      ],
+      "expected_tokens": [
+        "WITNESS_M03_GALOIS_CLOSURE_LEAK"
+      ],
+      "lean_theorem": "PurpleControlCert.BugInjection.M03.m03_buggy_not_safe",
+      "summary": "Drop CTCM-v2 Galois closure check permitting uncovered threat leak"
+    },
+    {
+      "case_id": "M04",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "patch": "patches/m04_autoimmune_fpr.diff",
+      "patch_sha256": "e7820b270b7b0a1ff7e907b04abfe5e903eed3ca23e16f11b7d48be988c3215b",
+      "patch_cwd": ".",
+      "verifier_cwd": ".",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_py_witness.py",
+        "--case",
+        "M04"
+      ],
+      "expected_tokens": [
+        "WITNESS_M04_AUTOIMMUNE_FPR_CAP"
+      ],
+      "lean_theorem": "PurpleControlCert.BugInjection.M04.m04_buggy_not_safe",
+      "summary": "Relax autoimmune FPR ceiling (fpr_lo <= fpr_cap) permitting disruptive blocking"
+    },
+    {
+      "case_id": "M05",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "patch": "patches/m05_same_family.diff",
+      "patch_sha256": "f8a4fbf25f44f05bf41774aef9c9d9c7c3b07c3f8d179fcf1b49110c8967cc2e",
+      "patch_cwd": ".",
+      "verifier_cwd": ".",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_py_witness.py",
+        "--case",
+        "M05"
+      ],
+      "expected_tokens": [
+        "WITNESS_M05_SAME_FAMILY_RHO1"
+      ],
+      "lean_theorem": "PurpleControlCert.BugInjection.M05.m05_buggy_not_safe",
+      "summary": "Relax strict cross-family decorrelation rho_cross < rho_same to <= admitting rho=1 collapse"
+    }
+  ]
+}

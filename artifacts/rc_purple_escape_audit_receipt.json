@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "schema_version": "purple_escape_audit.v2",
+  "repo": "purplecontrolcert-frontier",
+  "repo_path": "purplecontrolcert-frontier",
+  "zero_write_ro": true,
+  "gpu_vram_mib": 0,
+  "passed": true,
+  "total_findings": 0,
+  "high_findings": 0,
+  "medium_findings": 0,
+  "by_escape_id": {
+    "ESC-01": 0,
+    "ESC-02": 0,
+    "ESC-03": 0,
+    "ESC-04": 0,
+    "ESC-05": 0,
+    "ESC-06": 0,
+    "ESC-07": 0,
+    "ESC-08": 0,
+    "ESC-09": 0,
+    "ESC-10": 0
+  },
+  "findings": [],
+  "command": "purple audit-escapes"
+}

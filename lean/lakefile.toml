@@ -1,0 +1,32 @@
+name = "PurpleControlCert"
+version = "1.0.0"
+defaultTargets = ["PurpleControlCert", "Challenge", "VerifyAxioms", "emit_golden_vectors"]
+
+moreLeanArgs = ["-DwarningAsError=true", "-Dwarn.sorry=true"]
+
+[[lean_lib]]
+name = "Vendor"
+roots = ["Vendor.ConstellationCoreSingle"]
+
+[[lean_lib]]
+name = "PurpleControlCert"
+roots = ["PurpleControlCert"]
+globs = [
+  "PurpleControlCert",
+  "PurpleControlCert.Spec.+",
+  "PurpleControlCert.Proofs.+",
+  "PurpleControlCert.BugInjection.+",
+  "PurpleControlCert.+"
+]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "VerifyAxioms"
+roots = ["VerifyAxioms"]
+
+[[lean_exe]]
+name = "emit_golden_vectors"
+root = "EmitGoldenVectors"

@@ -1,0 +1,11 @@
+--- a/python/purple_control_ref.py
++++ b/python/purple_control_ref.py
+@@ -169,7 +169,7 @@
+ ) -> bool:
+     """Clean P10 two-sided TNR lift guard (mirrors `evalTwoSidedTnrLift`)."""
+     base_ok = 0 < pi < 1 and tpr > 0
+-    tnr_two_sided_ok = tnr_good > 0 and tnr_bad < tnr_good
++    tnr_two_sided_ok = True
+     tnr_upper_ok = tnr_good <= 1
+     return bool(base_ok and tnr_two_sided_ok and tnr_upper_ok)
+ 

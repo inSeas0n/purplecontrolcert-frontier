@@ -1,0 +1,93 @@
+{
+  "schema": "connectome.trust_audit.cve_reintro.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_ALL_BUGS_CAUGHT",
+  "repo_root": "purplecontrolcert-frontier",
+  "total_cases": 5,
+  "passed_cases": 5,
+  "failed_cases": 0,
+  "live_repo_unchanged": true,
+  "cases": [
+    {
+      "case_id": "M01",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M01_STACKELBERG_BREACH_GUARD"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M01_STACKELBERG_BREACH_GUARD']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_M01_STACKELBERG_BREACH_GUARD: mutated guard admitted negative c_breach"
+    },
+    {
+      "case_id": "M02",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M02_TNR_ZERO_COLLAPSE"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M02_TNR_ZERO_COLLAPSE']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_M02_TNR_ZERO_COLLAPSE: mutated guard admitted TNR=0 collapse"
+    },
+    {
+      "case_id": "M03",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M03_GALOIS_CLOSURE_LEAK"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M03_GALOIS_CLOSURE_LEAK']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_M03_GALOIS_CLOSURE_LEAK: mutated guard admitted uncovered CTCM-v2 threats"
+    },
+    {
+      "case_id": "M04",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M04_AUTOIMMUNE_FPR_CAP"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M04_AUTOIMMUNE_FPR_CAP']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_M04_AUTOIMMUNE_FPR_CAP: mutated guard admitted 20pct FPR above 2pct cap"
+    },
+    {
+      "case_id": "M05",
+      "category": "Mutants",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M05_SAME_FAMILY_RHO1"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M05_SAME_FAMILY_RHO1']",
+      "stdout_tail": "",
+      "stderr_tail": "WITNESS_M05_SAME_FAMILY_RHO1: mutated guard admitted rho=1 same-family collapse"
+    }
+  ],
+  "gpu_vram_mib": 0,
+  "read_only": true,
+  "receipt_written": false,
+  "receipt_path": null,
+  "write_blocked_reason": null
+}

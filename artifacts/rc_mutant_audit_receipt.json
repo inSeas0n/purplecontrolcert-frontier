@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "passed": true,
+  "schema_version": "rc.trust_audit.mutant_audit.v1",
+  "zero_write_ro": true,
+  "gpu_vram_mib": 0,
+  "repo": "purplecontrolcert-frontier",
+  "checks": {
+    "challenge_present": true,
+    "guard_msgs_count": 51,
+    "print_axioms_count": 51,
+    "positive_lean_files": 17,
+    "vacuous_hits_count": 0,
+    "positive_sorry_count": 0,
+    "bug_injection_files": 16,
+    "bug_injection_sorry_count": 0,
+    "bug_injection_reexported": true,
+    "neg_control_files": 12,
+    "comparator_present": true,
+    "comparator_hash_present": true,
+    "comparator_theorems_count": 51,
+    "formalization_yaml_present": true
+  },
+  "error_count": 0,
+  "warn_count": 0,
+  "vacuous_hits": [],
+  "findings": []
+}

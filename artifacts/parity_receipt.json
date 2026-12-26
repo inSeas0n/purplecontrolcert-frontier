@@ -1,0 +1,79 @@
+{
+  "schema_version": "purplecontrolcert.parity_receipt.v1",
+  "ok": true,
+  "pass": true,
+  "golden_vectors_sha256": "d15e0e700ce619ad1ba50a8274ceb45d0012422f047ce16f306c6f5fe5486da1",
+  "total_vectors": 160,
+  "accept_vectors": 80,
+  "reject_vectors": 80,
+  "unique_payload_count": 160,
+  "matched": 160,
+  "mismatch_count": 0,
+  "agreement_rate": 1.0,
+  "pearson_r": 1.0,
+  "max_abs_drift": 0.0,
+  "exact_zero_drift": true,
+  "by_family": {
+    "p1_fleet_af7": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p1_mtti": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p1_pssu": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p1_stackelberg": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p2_oracle_purity": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p2_tnr_ppv_lift": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p2_ville_trajectory": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p3_galois_ctcm24": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p4_immune_calibration": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    },
+    "p5_owasp_gateway": {
+      "total": 16,
+      "matched": 16,
+      "accept": 8,
+      "reject": 8
+    }
+  },
+  "mismatches": []
+}

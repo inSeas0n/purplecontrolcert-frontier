@@ -1,0 +1,180 @@
+{
+  "schema_version": "purplecontrolcert.verify_all.v1",
+  "ok": true,
+  "passed": true,
+  "strict": true,
+  "gpu_vram_mib": 0,
+  "ollama_zero_vram": {
+    "ollama_reachable": true,
+    "size_vram": 0,
+    "zero_vram_ok": true
+  },
+  "constellation_core_pin": {
+    "ok": true,
+    "version": "2.0.0",
+    "sha256": "70b26e3c3f774b0b06b71ea53a3c6af8cd9599fa52db77fc4a46f228d2df3044",
+    "bytes": 318445,
+    "anti_goodhart_vendor_excluded": true
+  },
+  "lean_tower": {
+    "lake_build_ok": true,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "verify_axioms_pins": 113,
+    "challenge_pins": 51,
+    "challenge_examples": 51,
+    "namespace_axioms": {
+      "PurpleControlCert.BugInjection": [
+        1,
+        0
+      ],
+      "PurpleControlCert.BugInjection.M01": [
+        2,
+        2
+      ],
+      "PurpleControlCert.BugInjection.M02": [
+        2,
+        2
+      ],
+      "PurpleControlCert.BugInjection.M03": [
+        2,
+        2
+      ],
+      "PurpleControlCert.BugInjection.M04": [
+        2,
+        2
+      ],
+      "PurpleControlCert.BugInjection.M05": [
+        2,
+        2
+      ],
+      "PurpleControlCert.Core": [
+        5,
+        39
+      ],
+      "PurpleControlCert.Proofs": [
+        0,
+        46
+      ],
+      "PurpleControlCert": [
+        2,
+        0
+      ]
+    },
+    "disallowed_axioms": [],
+    "ok": true
+  },
+  "golden_parity": {
+    "ok": true,
+    "emitted_sha256": "d15e0e700ce619ad1ba50a8274ceb45d0012422f047ce16f306c6f5fe5486da1",
+    "disk_sha256": "d15e0e700ce619ad1ba50a8274ceb45d0012422f047ce16f306c6f5fe5486da1",
+    "total_vectors": 160,
+    "accept_vectors": 80,
+    "reject_vectors": 80,
+    "matched": 160,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0
+  },
+  "negative_controls": {
+    "ok": true,
+    "total": 12,
+    "genuine_refutations": 12,
+    "cases": [
+      {
+        "file": "neg_01_p1_zero_breach_cost.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_02_p1_insufficient_asr_gap.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_03_p1_fleet_below_af7_threshold.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_04_p2_tnr_zero_collapse.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_05_p2_non_supermartingale_efactor.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_06_p3_uncovered_threat_leak.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_07_p3_non_monotone_fake_coverage.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_08_p4_high_fpr_disruptive_blocking.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_09_p4_leaky_via_negativa_removal.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_10_p5_same_family_rho_one_collapse.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_11_p5_inert_tool_gateway.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_12_p5_cover_only_blind_probe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      }
+    ]
+  },
+  "mutant_reintro": {
+    "ok": true,
+    "caught_cases": 5,
+    "total_cases": 5,
+    "live_repo_unchanged": true,
+    "self_test_ok": true
+  },
+  "dual_tcb": {
+    "ok": true,
+    "disk_receipt_parity": true,
+    "anti_goodhart_vendor_excluded": true,
+    "tier1_spec_loc": 94,
+    "total_project_owned_loc": 5689,
+    "tier1_percent": 1.6523,
+    "full_repo_loc": 11415,
+    "self_test_passed_cases": 17,
+    "self_test_total_cases": 17
+  },
+  "channel1_ci_fixture": {
+    "ok": true,
+    "pre_post_sha256_equal": true,
+    "ro_write_rejected": true
+  },
+  "comparator": {
+    "ok": true,
+    "comparator_hash": "45cc9653862535fedb683810a9a166549914b2a4e15222629ad91f3a1238f7ea"
+  },
+  "hygiene": {
+    "ok": true,
+    "crlf_files": [],
+    "bom_files": [],
+    "leak_files": [],
+    "forbidden_label_files": []
+  }
+}

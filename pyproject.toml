@@ -1,0 +1,30 @@
+[project]
+name = "purplecontrolcert-frontier"
+version = "1.0.0"
+description = "Pure-Init Lean 4.37.0 formal verification and zero-dependency exact-rational reference engine for adaptive Stackelberg purple games, anytime-valid calibration, 24-threat CTCM-v2 Galois coverage, immune equilibrium, and RSI covert-sabotage decorrelation."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Jordan D. Endres", email = "jdendres93@gmail.com" },
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["python", "."]
+testpaths = ["tests"]
+norecursedirs = ["lean/.lake", "third_party", "out", "build", "tmp"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+exclude = ["lean/.lake", ".pytest_cache", ".ruff_cache", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ty.environment]
+extra-paths = ["python", "."]
+
+[tool.ty.src]
+exclude = ["lean/.lake", ".pytest_cache", ".ruff_cache", ".venv"]

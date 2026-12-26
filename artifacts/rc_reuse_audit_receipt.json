@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "passed": true,
+  "schema_version": "rc.trust_audit.reuse_audit.v1",
+  "zero_write_ro": true,
+  "gpu_vram_mib": 0,
+  "repo": "purplecontrolcert-frontier",
+  "pin_status": "PIN_VERIFIED",
+  "pin_version": "2.0.0",
+  "pin_sha256": "70b26e3c3f774b0b06b71ea53a3c6af8cd9599fa52db77fc4a46f228d2df3044",
+  "actual_vendor_sha256": "70b26e3c3f774b0b06b71ea53a3c6af8cd9599fa52db77fc4a46f228d2df3044",
+  "vendored_rel": "lean/Vendor/ConstellationCoreSingle.lean",
+  "latest_core_version": "2.0.0",
+  "matches_latest_core": true,
+  "project_lean_files": 17,
+  "project_decls_scanned": 202,
+  "vendor_imports_count": 14,
+  "total_canon_refs": 43,
+  "pillars_used": {
+    "ConstellationCore.CertComb": 10,
+    "ConstellationCore.FinSum": 10,
+    "ConstellationCore.RatQ": 15,
+    "ConstellationCore.WireJson": 8
+  },
+  "duplicate_candidate_count": 0,
+  "duplicate_candidates": [],
+  "error_count": 0,
+  "findings": []
+}

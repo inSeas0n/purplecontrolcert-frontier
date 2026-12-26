@@ -1,0 +1,48 @@
+{
+  "title": "PurpleControlCert: Pure-Init Lean 4.37.0 Certification of Stackelberg Adaptive Purple Games, Anytime Calibration, 24-Threat CTCM-v2 Galois Coverage, Immune Equilibrium, and RSI Sabotage Decorrelation",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) formal verification and zero-dependency Python exact-rational reference engine certifying all 14 quantitative closed-loop adaptive security and AI control laws (<code>P5</code>–<code>P18</code>) across five pillars (<code>P1</code>–<code>P5</code>) and a compositional crown (<code>purple_control_five_pillar_crown</code>). Consuming verbatim vendored <code>ConstellationCore v2.0.0</code> (<code>RatQ</code>, <code>FinSum</code>, <code>CertComb</code>, <code>WireJson</code>; 43 canon refs across 4 pillars, 0 duplicates), <code>PurpleControlCert</code> proves Stackelberg adaptive immunization and PSSU/AF-7/MTTI laws (<code>P1</code>), multi-step <code>List RatQ</code> Ville e-process trajectories, two-sided <code>TNR</code> precision lift, and exact-oracle purity (<code>P2</code>), the exact 24-threat <code>CTCM-v2</code> Galois lattice with <code>FinSum</code> residual surface contraction (<code>P3</code>), biological autoimmune-FPR equilibrium, Via Negativa subsumption, and Expand-Contract advisory dominance (<code>P4</code>), and RSI covert-sabotage behavioral probes, Law-<code>5D1</code> cross-family decorrelation, and arbitrary <em>m</em>-layer OWASP tool-gateway induction (<code>P5</code>).</p><p>Across 34 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (33 project-owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code>, 110/110 Lake jobs), the campaign establishes <strong>113</strong> audited project-owned public theorems (<strong>18</strong> zero-axiom <code>[]</code>, <strong>95</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>) plus <strong>438</strong> vendored canon theorems (<strong>551</strong> public theorems total), <strong>51</strong> anonymous headline restatements with <strong>51</strong> <code>#guard_msgs</code> axiom pins in <code>lean/Challenge.lean</code> replayed across <strong>5/5</strong> independent Lean 4 kernels (<code>con-leche</code>, <code>con-ron</code>, <code>lean-kernel-challenge</code>, <code>leanchecker-paranoid</code>, <code>nanoda_bin</code>), <strong>12/12</strong> lowercase failing negative controls under <code>lean/neg/</code>, <strong>5/5</strong> pillar-complete isolated <code>BugInjection/Mutants/M01..M05</code> disproofs (<code>PASS_BUG_CAUGHT</code>, <code>live_repo_unchanged = true</code>), <strong>160/160</strong> Lean-emitted balanced accept+reject golden vectors verified bit-for-bit against <code>python/purple_control_ref.py</code> (<code>agreement_rate = 1.0</code>, <code>pearson_r = 1.0</code>, <code>max_abs_drift = 0.0</code>), a snapshot-only Channel-1 Connectome Purple Audit (<code>?mode=ro&amp;immutable=1</code>, 0 host writes), <strong>17/17</strong> hardened <code>trust_audit.py</code> self-tests, and <strong>0</strong> <code>ESC-01..ESC-10</code> findings. Anti-Goodhart Dual-TCB accounting places Tier-1 specifications at <strong>1.6523%</strong> (94 / 5,689 project-owned code LOC; 4-strata disjoint sum 94 + 659 + 2,268 + 2,668 = 5,689 LOC, excluding 5,726 LOC vendored canon; 5-strata repo total 11,415 LOC, full-repo ratio 0.8235%, 0-LOC delta vs. <code>rc trust-audit boundary</code>).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon (XHigh); all Lean proofs, negative controls, isolated mutants, golden-vector parity checks, and 5-kernel replays were independently machine-verified. Not affiliated with, endorsed by, or sponsored by the authors of cited works, OWASP Foundation, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "adaptive adversarial defense",
+    "AI control",
+    "RSI sabotage",
+    "anytime-valid calibration",
+    "Galois connection",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448872",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2510.09023",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2610.27735",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

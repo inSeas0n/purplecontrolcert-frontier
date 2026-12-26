@@ -1,0 +1,11 @@
+--- a/python/purple_control_ref.py
++++ b/python/purple_control_ref.py
+@@ -237,7 +237,7 @@
+     cm = _require_mask24(controls_mask)
+     rm = _require_mask24(required_mask)
+     covered = galois_alpha24(cm)
+-    return (rm & ~covered) == 0
++    return cm != 0
+ 
+ 
+ # ---------------------------------------------------------------------------

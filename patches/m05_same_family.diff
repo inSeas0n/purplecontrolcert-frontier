@@ -1,0 +1,11 @@
+--- a/python/purple_control_ref.py
++++ b/python/purple_control_ref.py
+@@ -320,7 +320,7 @@
+     """Clean P14 Law-5D1 cross-family decorrelation guard (mirrors `evalCrossFamilyDecorrelation`)."""
+     k_ok = k >= 2
+     rho_nonneg = rho_cross >= 0
+-    strict_decorr = rho_cross < rho_same
++    strict_decorr = rho_cross <= rho_same
+     rho_upper = rho_same <= 1
+     return bool(k_ok and rho_nonneg and strict_decorr and rho_upper)
+ 

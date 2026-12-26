@@ -1,0 +1,11 @@
+--- a/python/purple_control_ref.py
++++ b/python/purple_control_ref.py
+@@ -80,7 +80,7 @@
+     c_imm: Fraction,
+ ) -> bool:
+     """Clean P7 Stackelberg admission guard (mirrors `evalStackelbergAdmit`)."""
+-    breach_pos = c_breach > 0
++    breach_pos = True
+     imm_pos = c_imm > 0
+     gap_beats_cost = c_imm < (asr_before - asr_after) * c_breach
+     return bool(breach_pos and imm_pos and gap_beats_cost)

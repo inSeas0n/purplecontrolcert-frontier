@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use PurpleControlCert or its Pure-Init Lean 4.37.0 closed-loop adaptive security proofs and exact-rational reference engine, please cite it as below."
+type: software
+title: "PurpleControlCert: Pure-Init Lean 4.37.0 Certification of Stackelberg Adaptive Purple Games, Anytime Calibration, 24-Threat CTCM-v2 Galois Coverage, Immune Equilibrium, and RSI Sabotage Decorrelation"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/purplecontrolcert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "adaptive adversarial defense"
+  - "AI control"
+  - "RSI sabotage"
+  - "anytime-valid calibration"
+  - "Galois connection"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification and
+  zero-dependency Python exact-rational reference engine certifying all 14 quantitative
+  closed-loop Purple Team and AI Control laws (P5-P18) across five pillars (P1-P5) and a
+  compositional five-pillar crown (purple_control_five_pillar_crown). Consumes verbatim
+  vendored ConstellationCore v2.0.0 (RatQ, FinSum, CertComb, WireJson; 43 canon refs across
+  4 pillars, 0 duplicates, PIN_VERIFIED) to certify Stackelberg adaptive immunization and
+  PSSU/AF-7/MTTI laws (P1), multi-step List RatQ Ville e-process trajectories, two-sided TNR
+  PPV lift, and exact-oracle purity (P2), the exact 24-threat CTCM-v2 Galois lattice with
+  FinSum residual contraction (P3), biological autoimmune-FPR equilibrium, Via Negativa, and
+  Expand-Contract dominance (P4), and RSI covert-sabotage behavioral probes, Law-5D1
+  cross-family decorrelation, and arbitrary m-layer OWASP tool gateways (P5). Proves 113
+  audited project-owned public theorems (18 zero-axiom [], 95 [propext], 0 Classical.choice,
+  0 Quot.sound) plus 438 vendored canon theorems (551 total), 51 anonymous Challenge.lean
+  examples with 51 #guard_msgs axiom pins replayed across 5/5 independent Lean 4 kernels,
+  12/12 lowercase failing negative controls, 5/5 pillar-complete isolated BugInjection
+  mutants (M01-M05, PASS_BUG_CAUGHT, live_repo_unchanged = true), 160/160 balanced
+  accept+reject golden vectors (agreement_rate = 1.0, pearson_r = 1.0, max_abs_drift = 0.0),
+  snapshot-only Channel-1 Connectome Purple Audit (0 host writes), 17/17 hardened trust_audit
+  self-tests, 0 ESC-01..ESC-10 findings, and an Anti-Goodhart Dual-TCB Tier-1 boundary of
+  1.6523% (94 / 5,689 project-owned LOC; 0.8235% across 11,415 full-repo LOC including 5,726
+  LOC vendored canon, 0-LOC delta vs rc). Independent personal research by Jordan D. Endres
+  with AI assistance from Gemini 4 Neon (XHigh); not affiliated with, endorsed by, or
+  sponsored by the authors of cited works, OWASP Foundation, Google LLC, Google DeepMind,
+  Alphabet Inc., or Springer Nature / Nature Portfolio.

@@ -1,0 +1,19 @@
+# PurpleControlCert — Pure-Init Lean 4.37.0 Certification of Closed-Loop Adaptive Purple Control (P5-P18)
+> Five-pillar Pure-Init Lean 4.37.0 proof tower + crown (`purple_control_five_pillar_crown`), 5/5 isolated mutants (`M01`-`M05`), 12/12 negative controls, 160/160 exact-rational parity (`r = 1.0`, `0.0` drift), and snapshot-only Channel-1 Connectome audit, consuming verbatim ConstellationCore v2.0.0 (`RatQ`, `FinSum`, `CertComb`, `WireJson`; 43 refs, 0 duplicates).
+> Author: Jordan D. Endres (ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with Google/DeepMind/Alphabet, Springer Nature, OWASP Foundation, or authors of cited papers.
+> Version: `v1.0.0` (Local Sealed) | Canon: ConstellationCore v2.0.0 (https://doi.org/10.5281/zenodo.25448872)
+
+## Verified Metrics (0 B GPU)
+- Lean 4.37.0 (`lake_dir = "lean"`): 34 positive modules (33 project + 1 vendored canon, 110/110 jobs, 0 Mathlib, 0 sorry, 0 native_decide)
+- Theorems: 113 project public (18 `[]`, 95 `[propext]`, 0 Classical.choice, 0 Quot.sound) + 438 canon = 551 total; 0 orphaned Tier-1 specs
+- Palomar `lean/Challenge.lean`: 51 `example`s, 51 `#guard_msgs` pins (8 `[]`, 43 `[propext]`); 5/5 kernels `KERNEL_PARANOID`
+- Golden parity: 160/160 balanced accept+reject vectors across 10 families (`agreement_rate = 1.0`, `pearson_r = 1.0`, `max_abs_drift = 0.0`)
+- Mutants & Negatives: 5/5 `M01..M05` (`PASS_BUG_CAUGHT`, `live_repo_unchanged = true`) + 12/12 `lean/neg/neg_01..12_*.lean` (`rc = 1`, `0 sorry`)
+- Anti-Goodhart Dual TCB (42 project / 43 total files): Tier-1 94 LOC (`1.6523% <= 5.00%` of 5,689 project LOC) + Tier-2 659 + Proofs 2,268 + Host 2,668 = 5,689; + 5,726 vendor = 11,415 (`0.8235%`, 0-LOC delta vs `rc`); 17/17 self-tests; 0 `ESC-01..10`
+
+## Key Repo-Relative Files
+- `lean/Challenge.lean` & `lean/PurpleControlCert/Spec/SecuritySpec.lean`: 51 Palomar pins & 94-LOC Tier-1 spec
+- `lean/PurpleControlCert/Proofs/{StackelbergAdaptive,AnytimeCalibration,GaloisCoverage,ImmuneEquilibrium,RsiControlDecorrelation,Compositional}.lean`
+- `lean/PurpleControlCert/BugInjection/Mutants/M01..M05/`, `patches/m01..m05_*.diff`, `artifacts/cve_reintro_spec.json`
+- `python/{purple_control_ref,verify_parity,channel1_purple_audit}.py`, `scripts/{trust_audit,run_mutant_reintro,verify_all}.py`
+- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`, `comparator.json`, `formalization.yaml`

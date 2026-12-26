@@ -1,0 +1,11 @@
+--- a/python/purple_control_ref.py
++++ b/python/purple_control_ref.py
+@@ -260,7 +260,7 @@
+     fpr_cap: Fraction,
+ ) -> bool:
+     """Clean P4/P12 autoimmune-FPR calibration guard (mirrors `evalImmuneCalibration`)."""
+-    cap_ok = fpr_lo <= fpr_cap
++    cap_ok = True
+     improved_ok = fpr_lo < fpr_hi and leak_lo <= leak_hi and c_fp > 0 and c_fn >= 0
+     return bool(cap_ok and improved_ok)
+ 

@@ -1,0 +1,42 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "PurpleControlCert: Pure-Init Lean 4.37.0 Certification of Stackelberg Adaptive Purple Games, Anytime Calibration, 24-Threat CTCM-v2 Galois Coverage, Immune Equilibrium, and RSI Sabotage Decorrelation",
+  "version": "1.0.0",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC0-1.0",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "codeRepository": "https://github.com/inSeas0n/purplecontrolcert-frontier",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "Lean 4.37.0 (Pure Init) + Python 3 (stdlib only, 0 B GPU)",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com",
+      "url": "https://jordanendres.com"
+    }
+  ],
+  "keywords": [
+    "adaptive adversarial defense",
+    "AI control",
+    "RSI sabotage",
+    "anytime-valid calibration",
+    "Galois connection",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "description": "Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry) formal verification and zero-dependency Python exact-rational reference engine certifying all 14 quantitative laws (P5-P18) across five pillars plus a compositional crown (purple_control_five_pillar_crown), consuming verbatim ConstellationCore v2.0.0 (RatQ, FinSum, CertComb, WireJson; 43 refs across 4 pillars, 0 duplicates): 113 project-owned public theorems (18 zero-axiom [], 95 [propext], 0 Classical.choice, 0 Quot.sound) + 438 vendored canon = 551 total, 51 Challenge.lean examples / 51 axiom pins (5/5 Palomar kernels), 160/160 balanced accept+reject golden vectors verified bit-for-bit against python/purple_control_ref.py (agreement_rate = 1.0, pearson_r = 1.0, max_abs_drift = 0.0), 5/5 isolated BugInjection mutants (M01-M05, PASS_BUG_CAUGHT, live_repo_unchanged = true), 12/12 lowercase lean/neg/ kernel refutations, snapshot-only Channel-1 Connectome Purple Audit (0 host writes), 17/17 AST+Lean trust_audit self-tests, 0 ESC-01..10 findings, and 1.6523% Tier-1 Dual-TCB (94 / 5,689 project LOC excluding 5,726 LOC vendored canon; 11,415 full-repo LOC, 0.8235%, 0-LOC delta vs rc). Independent personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not affiliated with, endorsed by, or sponsored by the authors of cited works, OWASP Foundation, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio."
+}

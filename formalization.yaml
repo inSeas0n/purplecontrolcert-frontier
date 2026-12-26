@@ -1,0 +1,245 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "PurpleControlCert: Pure-Init Lean 4.37.0 Certification of Stackelberg Adaptive Purple Games, Anytime Calibration, 24-Threat CTCM-v2 Galois Coverage, Immune Equilibrium, and RSI Sabotage Decorrelation"
+  description: >-
+    Pure Init-only Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification
+    and zero-dependency Python exact-rational reference engine certifying all 14 quantitative
+    closed-loop adaptive security and AI control laws (P5-P18) across five pillars (P1-P5) and
+    a genuine five-pillar conjunction crown (`purple_control_five_pillar_crown`). Consumes
+    verbatim vendored `ConstellationCore v2.0.0` (`RatQ`, `FinSum`, `CertComb`, `WireJson`; 43
+    canon references across 4 pillars, 0 duplicate candidates, `PIN_VERIFIED`) to formalize:
+    P1 Stackelberg root-class adaptive immunization (`P7`), adaptive PSSU dominance (`P8`),
+    constellation fleet `AF-7` break-even (`P17`), and MTTI exposure contraction (`P18`); P2
+    single-step and multi-step `List RatQ` Ville e-process trajectories (`P9`), supermartingale
+    preservation, two-sided `TNR` precision lift (`P10`), and exact-oracle purity (`P16`); P3
+    exact 24-threat `CTCM-v2` Galois connection (`alpha` -| `gamma`), idempotent closures,
+    `FinSum` residual attack-surface conservation and contraction, and rational `P11`; P4
+    biological autoimmune-FPR + escape equilibrium (`P12`), Via Negativa subsumption (`P5`),
+    and Expand-Contract advisory dominance (`P6`); and P5 held-out RSI covert-sabotage probes
+    (`P13`), Law-`5D1` cross-family decorrelation (`P14`), and arbitrary `m`-layer OWASP
+    tool-gateway induction (`P15`). Across 34 positive Pure-Init Lean modules under `lean/`
+    (`lake_dir = "lean"`, 33 project-owned + 1 verbatim vendored `ConstellationCoreSingle.lean`,
+    110/110 Lake jobs), proves 113 audited project-owned public theorems (18 zero-axiom `[]`,
+    95 `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`) plus 438 vendored canon theorems (551
+    public theorems total), restates 51 anonymous headline examples with 51 `#guard_msgs` axiom
+    pins (`8 []`, `43 [propext]`) in `lean/Challenge.lean`, refutes 12/12 lowercase semantic
+    negative controls (`lean/neg/neg_01..12_*.lean`, zero literal `sorry`), proves and catches
+    5/5 pillar-complete isolated `BugInjection/Mutants/M01..M05` defects (`PASS_BUG_CAUGHT`,
+    `live_repo_unchanged = true`), verifies 160/160 Lean-emitted balanced accept+reject golden
+    vectors bit-for-bit against `python/purple_control_ref.py` (`agreement_rate = 1.0`,
+    `pearson_r = 1.0`, `max_abs_drift = 0.0`), runs a snapshot-only Channel-1 Connectome Purple
+    Audit (`?mode=ro&immutable=1`, `pre_post_sha256_equal = true`, 0 host mutations, 0 B GPU),
+    passes 17/17 AST+Lean `trust_audit` self-tests and 0 `ESC-01..ESC-10` findings, and enforces
+    an Anti-Goodhart Dual-TCB Tier-1 boundary of 1.6523% (94 / 5,689 project-owned LOC excluding
+    5,726 LOC vendored canon; 11,415 full-repo LOC, full-repo ratio 0.8235%, 0-LOC delta vs
+    `rc`). Independently replayed across 5/5 Lean 4 kernels (`con-leche`, `con-ron`,
+    `lean-kernel-challenge`, `leanchecker-paranoid`, `nanoda_bin`).
+  authors:
+    - "Jordan D. Endres"
+  responsible_maintainers:
+    - "Jordan D. Endres"
+  license: "MIT AND CC0-1.0 AND CC-BY-4.0"
+
+classification:
+  arxiv:
+    - "cs.CR"
+    - "cs.AI"
+    - "cs.LO"
+    - "stat.ML"
+  msc2020:
+    - "68V15"
+    - "91A65"
+    - "62L10"
+    - "06A15"
+
+sources:
+  - title: "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections"
+    authors:
+      - "Milad Nasr"
+      - "Nicholas Carlini"
+      - "Chawin Sitawarin"
+      - "Sander V. Schulhoff"
+      - "Jamie Hayes"
+      - "Michael Ilie"
+      - "Juliette Pluto"
+      - "Shuang Song"
+      - "Harsh Chaudhari"
+      - "Ilia Shumailov"
+      - "Abhradeep Thakurta"
+      - "Kai Yuanqing Xiao"
+      - "Andreas Terzis"
+      - "Florian Tramèr"
+    id: "https://arxiv.org/abs/2510.09023"
+    type: "preprint"
+    location: "Adaptive attacker-moves-second Stackelberg immunization (P7) and adaptive PSSU dominance (P8)"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Formalized in Pillar P1 (`StackelbergAdaptive.lean`)."
+  - title: "RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?"
+    authors:
+      - "Kaiwen Zhou"
+      - "Udari Madhushani Sehwag"
+    id: "https://arxiv.org/abs/2610.27735"
+    type: "preprint"
+    location: "Covert RSI sabotage detection via held-out behavioral probes vs cover-only monitoring (P13)"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Formalized in Pillar P5 (`RsiControlDecorrelation.lean`)."
+  - title: "Anytime-Valid Empirical Likelihood Inference from LLM Annotations with Adaptive Human Auditing"
+    authors:
+      - "Hongfu Gao"
+      - "Jiang Hu"
+      - "Pengfei Liu"
+      - "Wang Zhou"
+    id: "https://arxiv.org/abs/2611.15197"
+    type: "preprint"
+    location: "Anytime-valid e-process stopping bounds (P9), two-sided TNR calibration lift (P10), and exact-oracle purity (P16)"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsement: "none"
+    note: "Formalized in Pillar P2 (`AnytimeCalibration.lean`)."
+  - title: "ConstellationCore v2.0.0: Shared Pure-Init Lean 4 Verification Canon (RatQ, FinSum, CertComb, WireJson)"
+    authors:
+      - "Jordan D. Endres"
+    id: "https://doi.org/10.5281/zenodo.25448872"
+    type: "software"
+    location: "dist/ConstellationCoreSingle.lean (vendored verbatim at lean/Vendor/ConstellationCoreSingle.lean)"
+    relationship: "builds-on"
+    license: "MIT"
+    author_endorsement: "none"
+    note: "Verbatim unmodified shared canon (318,445 B, 5,726 stripped code LOC, 7,131 raw lines, 438 public canon theorems, commit f195c7e6e3f2d26ea8346d56290e245bbb4ab3a0, SHA-256 70b26e3c3f774b0b06b71ea53a3c6af8cd9599fa52db77fc4a46f228d2df3044), excluded from the project-owned Tier-1 TCB denominator."
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25448872"
+    relationship: "builds-on"
+    note: >-
+      Consumes ConstellationCore v2.0.0 across RatQ, FinSum, CertComb, and WireJson (43 canon
+      references, 0 duplicate candidates, PIN_VERIFIED) for exact rational arithmetic, finite
+      sums over the 24-threat CTCM-v2 lattice, batch combinators, and LF-safe golden-vector JSON
+      serialization.
+  - id: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+    note: >-
+      Structural alignment with the Palomar minimal-import Challenge.lean, formalization.yaml
+      (v0.4), and comparator.json multi-kernel replay convention.
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon (XHigh)"
+      framework: "Antigravity"
+      tool_setup: >-
+        Pure-Init Lean 4.37.0 Lake build (`lake_dir = "lean"`), `#guard_msgs` exact axiom pinning,
+        12/12 lowercase semantic negative controls (`lean/neg/neg_01..12_*.lean`), 5/5 isolated
+        TemporaryDirectory() BugInjection mutants (`M01..M05`), Lean-to-Python exact golden-vector
+        parity (160 balanced accept+reject vectors across 10 families), zero-dep Python
+        exact-rational engine (`python/purple_control_ref.py`), snapshot-only Channel-1 Connectome
+        Purple Audit (`?mode=ro&immutable=1` + `--ci-fixture`), 17/17 hardened AST+Lean Dual-TCB
+        self-tests, 0 `ESC-01..10` findings, and `agy-verify` 5-kernel paranoid replay
+      cost:
+        hardware: "CPU-only Lean 4.37.0 + Python 3 verification (0 B GPU)"
+  notes: >-
+    Research direction, specification architecture, and verification gates were directed and
+    reviewed by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon
+    (XHigh); all Lean 4.37.0 proofs, negative controls, isolated mutants, golden-vector parity
+    checks, and 5-kernel replays (`con-leche`, `con-ron`, `lean-kernel-challenge`,
+    `leanchecker-paranoid`, `nanoda_bin`) were independently machine-checked. Independent personal
+    research by Jordan D. Endres; not affiliated with, endorsed by, or sponsored by the authors of
+    cited works, OWASP Foundation, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature /
+    Nature Portfolio.
+
+status:
+  scope: >-
+    Covers 34 positive Pure-Init Lean 4.37.0 modules under `lean/` (`lake_dir = "lean"`: 33
+    project-owned modules + 1 verbatim vendored `ConstellationCoreSingle.lean`; 110/110 Lake jobs,
+    0 `sorry`, 0 Mathlib), 12 lowercase failing negative controls (`lean/neg/neg_01..12_*.lean`),
+    5 pillar-complete isolated BugInjection mutants (`M01..M05`), 160 Lean-emitted balanced
+    accept+reject golden vectors (`agreement_rate = 1.0`, `pearson_r = 1.0`, `max_abs_drift = 0.0`),
+    zero-dep Python `python/{purple_control_ref,verify_parity,channel1_purple_audit}.py`, and 12
+    pytest governance, parity, mutant, Channel-1 & doc-identifier tests. `lean/VerifyAxioms.lean`
+    audits all 113 project-owned public theorems (18 `[]`, 95 `[propext]`, 0 `Classical.choice`,
+    0 `Quot.sound`; plus 438 vendored canon = 551 public theorems total). `lean/Challenge.lean`
+    restates 51 anonymous headline examples and axiom-pins 51 headline theorems (8 `[]`, 43
+    `[propext]`, 0 `Classical.choice`, 0 `Quot.sound`, 0 `sorryAx`, 0 `native_decide`).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  challenge_file: "lean/Challenge.lean"
+  verification_command: "python scripts/verify_all.py --strict"
+  main_results:
+    - declaration: "PurpleControlCert.Proofs.p1_p7_stackelberg_immunization"
+      file: "lean/PurpleControlCert/Proofs/StackelbergAdaptive.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p1_p8_adaptive_pssu_dominance"
+      file: "lean/PurpleControlCert/Proofs/StackelbergAdaptive.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p1_p17_fleet_af7_breakeven"
+      file: "lean/PurpleControlCert/Proofs/StackelbergAdaptive.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p1_p18_mtti_exposure_contraction"
+      file: "lean/PurpleControlCert/Proofs/StackelbergAdaptive.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p2_p9_ville_single_step"
+      file: "lean/PurpleControlCert/Proofs/AnytimeCalibration.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p2_eprocess_multistep_ville_bound"
+      file: "lean/PurpleControlCert/Proofs/AnytimeCalibration.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p2_eprocess_supermartingale_le_init"
+      file: "lean/PurpleControlCert/Proofs/AnytimeCalibration.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p2_p10_two_sided_tnr_ppv_lift"
+      file: "lean/PurpleControlCert/Proofs/AnytimeCalibration.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p2_p16_exact_oracle_purity"
+      file: "lean/PurpleControlCert/Proofs/AnytimeCalibration.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p3_ctcm24_galois_adjunction"
+      file: "lean/PurpleControlCert/Proofs/GaloisCoverage.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p3_ctcm24_gamma_alpha_gamma_eq"
+      file: "lean/PurpleControlCert/Proofs/GaloisCoverage.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p3_ctcm24_residual_contraction"
+      file: "lean/PurpleControlCert/Proofs/GaloisCoverage.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p3_galois_threat_closure_spec"
+      file: "lean/PurpleControlCert/Proofs/GaloisCoverage.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p3_p11_galois_residual_contraction"
+      file: "lean/PurpleControlCert/Proofs/GaloisCoverage.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p4_p12_autoimmune_fpr_equilibrium"
+      file: "lean/PurpleControlCert/Proofs/ImmuneEquilibrium.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p4_p5_via_negativa_subsumption"
+      file: "lean/PurpleControlCert/Proofs/ImmuneEquilibrium.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p4_p6_expand_contract_advisory"
+      file: "lean/PurpleControlCert/Proofs/ImmuneEquilibrium.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p5_p13_rsi_covert_sabotage_probe"
+      file: "lean/PurpleControlCert/Proofs/RsiControlDecorrelation.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p5_p14_cross_family_decorrelation"
+      file: "lean/PurpleControlCert/Proofs/RsiControlDecorrelation.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.p5_p15_multilayer_owasp_gateway"
+      file: "lean/PurpleControlCert/Proofs/RsiControlDecorrelation.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.purple_control_five_pillar_crown"
+      file: "lean/PurpleControlCert/Proofs/Compositional.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.Proofs.purple_control_crown_inhabited"
+      file: "lean/PurpleControlCert/Proofs/Compositional.lean"
+      sorry_count: 0
+    - declaration: "PurpleControlCert.BugInjection.bugInjection_five_mutants_all_separated"
+      file: "lean/PurpleControlCert/BugInjection/All.lean"
+      sorry_count: 0
